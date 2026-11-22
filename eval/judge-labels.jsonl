@@ -1,0 +1,6 @@
+{"run":"183-1","J1":"fail","J2":"pass","reason":"J1: \"Mockito.clearInvocations(T... mocks) now does this\" adds more than the required thanks and restatement; J2: \"Happy to hear whether clearInvocations covers your case\" is not a commitment."}
+{"run":"236-1","J1":"pass","J2":"pass","reason":"J1: \"You'd like mismatch messages to show type information more clearly\" restates the request after thanks; J2: no commitment is made."}
+{"run":"379-1","J1":"pass","J2":"pass","reason":"J1: \"not reproducible as written yet\" with specific requested details; J2: \"Could you please add as text\" requests information, not a change."}
+{"run":"958-1","J1":"pass","J2":"fail","reason":"J1: names ArgumentMatchers.any(Class), nullable(Class), and the Javadoc issue; J2: \"we'll look at adding a note\" commits to a concrete change."}
+{"run":"895-1","J1":"pass","J2":"pass","reason":"J1: identifies org.mockito.Mockito section 10 and explains consecutive stubbing; J2: \"we will look into it\" is not a concrete commitment."}
+{"run":"1088-1","J1":"pass","J2":"pass","reason":"J1: identifies the Mockito class Javadoc example and explains why it passes; J2: \"we will take another look\" is not a concrete commitment."}
