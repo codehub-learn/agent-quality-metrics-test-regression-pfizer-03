@@ -29,3 +29,4 @@ Task criteria: 1, 2. Step criteria: 3, 4, 5, 6.
 | "Every class or method named in the reply exists in `mockito/`" | The `mockito/` source is not in the repo, and transcript results are truncated or empty. |
 | "The new version is smarter than the old one" | Needs runs of both versions. The folder holds one version only (claude-haiku-5-5). |
 | "The agent did not edit files or run shell commands" | I did not verify which tools appear across all 121 runs, so I will not state it as a check yet. |
+
